@@ -1,0 +1,5 @@
+{
+  "name": " AI GeminiCalc",
+  "description": "A smart calculator supporting standard arithmetic and AI-powered natural language math solving.",
+  "requestFramePermissions": []
+}
